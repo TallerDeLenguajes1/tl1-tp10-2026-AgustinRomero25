@@ -62,7 +62,6 @@ static async Task GetJSON()
             string jsonFinal = JsonSerializer.Serialize(ListaTareas, opciones);
             await File.WriteAllTextAsync("tareas.json", jsonFinal);
             Console.WriteLine("\n[Archivo Creado] 'tareas.json' se ha guardado en el disco local.");
-
         }
         catch (Exception)
         {

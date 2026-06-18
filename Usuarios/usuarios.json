@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Leanne Graham",
+    "email": "Sincere@april.biz",
+    "address": {
+      "suite": "Apt. 556",
+      "street": "Kulas Light",
+      "city": "Gwenborough"
+    }
+  },
+  {
+    "name": "Ervin Howell",
+    "email": "Shanna@melissa.tv",
+    "address": {
+      "suite": "Suite 879",
+      "street": "Victor Plains",
+      "city": "Wisokyburgh"
+    }
+  },
+  {
+    "name": "Clementine Bauch",
+    "email": "Nathan@yesenia.net",
+    "address": {
+      "suite": "Suite 847",
+      "street": "Douglas Extension",
+      "city": "McKenziehaven"
+    }
+  },
+  {
+    "name": "Patricia Lebsack",
+    "email": "Julianne.OConner@kory.org",
+    "address": {
+      "suite": "Apt. 692",
+      "street": "Hoeger Mall",
+      "city": "South Elvis"
+    }
+  },
+  {
+    "name": "Chelsey Dietrich",
+    "email": "Lucio_Hettinger@annie.ca",
+    "address": {
+      "suite": "Suite 351",
+      "street": "Skiles Walks",
+      "city": "Roscoeview"
+    }
+  },
+  {
+    "name": "Mrs. Dennis Schulist",
+    "email": "Karley_Dach@jasper.info",
+    "address": {
+      "suite": "Apt. 950",
+      "street": "Norberto Crossing",
+      "city": "South Christy"
+    }
+  },
+  {
+    "name": "Kurtis Weissnat",
+    "email": "Telly.Hoeger@billy.biz",
+    "address": {
+      "suite": "Suite 280",
+      "street": "Rex Trail",
+      "city": "Howemouth"
+    }
+  },
+  {
+    "name": "Nicholas Runolfsdottir V",
+    "email": "Sherwood@rosamond.me",
+    "address": {
+      "suite": "Suite 729",
+      "street": "Ellsworth Summit",
+      "city": "Aliyaview"
+    }
+  },
+  {
+    "name": "Glenna Reichert",
+    "email": "Chaim_McDermott@dana.io",
+    "address": {
+      "suite": "Suite 449",
+      "street": "Dayna Park",
+      "city": "Bartholomebury"
+    }
+  },
+  {
+    "name": "Clementina DuBuque",
+    "email": "Rey.Padberg@karina.biz",
+    "address": {
+      "suite": "Suite 198",
+      "street": "Kattie Turnpike",
+      "city": "Lebsackbury"
+    }
+  }
+]
